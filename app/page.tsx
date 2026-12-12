@@ -1,69 +1,55 @@
-import Image from "next/image";
+import Link from "next/link";
+import TypingEffect from "./_Components/Animations/TypingEffect";
+import Hero from "./_Components/Hero";
+import HeroSkills from "./_Components/HeroSkills";
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <>
+      <section className="h-dvh relative flex items-center justify-center">
+        <div className="hero w-4xl max-sm:mx-5 mx-auto text-center">
+          <div className="bg-console p-5 border border-border rounded-lg font-mono shadow-deep mb-8">
+            <div className="flex items-center justify-between mb-4 text-sm text-muted-foreground">
+              <div className="flex items-center justify-center gap-3">
+                <div className="w-3 h-3 bg-red-500 rounded-full"></div>
+                <div className="w-3 h-3 bg-yellow-500 rounded-full"></div>
+                <div className="w-3 h-3 bg-green-500 rounded-full"></div>
+              </div>
+              <span>mustafa@engineer:~$</span>
+            </div>
+            <p className="text-lg text-left">
+              <span className="text-primary">$</span>
+              <span className="text-foreground">echo "<TypingEffect moreClasses="text-green-500" text="Hi, I'm Mustafa Mohamed" />"</span>
+            </p>
+          </div>
+          <Hero />
+          <HeroSkills />
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+        <div className="absolute bottom-2 left-2 right-2 font-mono flex items-center justify-between text-sm">
+          <span>System Status: online</span>
+          <span>Response Time &#60; 100ms</span>
         </div>
-      </main>
-    </div>
+      </section>
+      <section className="py-20">
+        <div className="flex items-center justify-center max-sm:px-5">
+          <div className="max-w-3xl max-sm:w-full text-center border border-border rounded-lg p-12 shadow-deep">
+            <h2 className="text-3xl font-cairo font-bold mb-4 text-foreground font-jakarta">Let's Build Something <span className="text-primary">Smart</span></h2>
+            <p className="text-xl text-p mb-8 max-w-2xl mx-auto text-pretty">Ready to transform your backend vision into a scalable, maintainable reality? Let's discuss your project and create something extraordinary together.</p>
+            <div className="flex items-center justify-center gap-2 flex-wrap">
+              <Link href="/projects" className="inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm font-medium font-mono duration-200 ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 bg-primary text-primary-foreground hover:bg-primary/90 h-11 rounded-md px-8 btn-terminal group">
+                <span>Start a conversation</span>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-arrow-right preview-icon w-4 h-4">
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" />
+                </svg>
+              </Link>
+              <Link href="/projects" className="inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 border border-border bg-background hover:bg-accent-blue h-11 rounded-md px-8">
+                View my work
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+    </>
   );
 }

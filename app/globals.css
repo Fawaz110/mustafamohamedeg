@@ -5,22 +5,86 @@
   --foreground: #171717;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+@theme {
+  /* --color-muted: #777D87;
+  --color-primary: #17191C;
+  --color-bg: #ffffff;
+  --color-surface: #F5F6F7;
+  --color-accent-blue: #315EFB;
+  --color-border: #E7E9ED; */
+  --color-background: #101A16;
+  --color-green: #00cc00;
+  --color-surface: #17241E;
+  --color-surface-muted: #1D2D25;
+  --color-text-primary: #EAF2EC;
+  --color-text-secondary: #A7B7AC;
+  --color-text-muted: #7F9487;
+  --color-border: #2B4035;
+  --color-primary: #fbbd23;
+  --color-primary-foreground: #121417;
+  --color-console: #1A1D22;
+  --color-console-2: #1b1d23;
+  --color-muted: #21252b;
+  --color-foreground: #fff2cc;
+  --color-primary-hover: #83E2B6;
+  --color-accent: #E4B86A;
+  --color-accent-blue: #004080;
+  --color-p: #b8af94;
+  --shadow-deep: 0 8px 32px #090a0ce6;
+  --font-jakarta: Plus_Jakarta_Sans, sans-serif;
+  --font-inter: Inter, sans-serif;
+  --font-jetbrains-mono: JetBrains_Mono, sans-serif;
+  /* --gradient-console: linear-gradient(180deg, #1b1d23, #121417); */
 }
 
 body {
+  color: #b8af94;
+  
+}
+
+@layer components {
+  .nav-link {
+    @apply duration-200 px-4 py-2 rounded-lg flex items-center gap-1 text-p font-medium hover:bg-muted hover:text-foreground;
+  }
+
+  .active {
+    @apply bg-primary text-primary-foreground;
+  }
+
+  .typing-cursor {
+    @apply inline-block text-green-500 -me-1 -ms-1;
+  }
+
+  .typing-cursor {
+    animation: blink 0.8s step-end infinite;
+  }
+}
+
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+@font-face {
+  font-family: Plus_Jakarta_Sans;
+  src: url("/fonts/Plus_Jakarta_Sans/PlusJakartaSans-VariableFont_wght.ttf") format("ttf");
+}
+
+@font-face {
+  font-family: Inter;
+  src: url("/fonts/Inter/Inter-VariableFont_opsz\,wght.ttf") format("ttf");
+}
+
+@font-face {
+  font-family: JetBrains_Mono;
+  src: url("/fonts/JetBrains_Mono/JetBrainsMono-VariableFont_wght.ttf") format("ttf");
+}
+
+
+/* body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
-}
+} */
