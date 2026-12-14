@@ -36,7 +36,7 @@ export default function Navbar() {
                     <span className="text-foreground">Mohamed</span>
                 </a>
                 {/* max-lg:hidden */}
-                <div ref={navingationLinksRef} className="max-lg:fixed max-lg:top-0 max-lg:left-0 max-lg:right-0 max-lg:h-dvh max-lg:flex max-lg:duration-200">
+                <div ref={navingationLinksRef} className="max-lg:fixed max-lg:top-0 max-lg:left-0 max-lg:right-0 max-lg:opacity-0 max-lg:-translate-x-full max-lg:h-dvh max-lg:flex max-lg:duration-200">
                     <ul className="flex max-lg:flex-col lg:items-center gap-1 max-lg:bg-console max-lg:w-3/4 max-lg:p-5">
                         <li onClick={() => toggleNavigationLinks() }>
                             <Link
