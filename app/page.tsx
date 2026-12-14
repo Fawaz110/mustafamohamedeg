@@ -2,8 +2,18 @@ import Link from "next/link";
 import TypingEffect from "./_Components/Animations/TypingEffect";
 import Hero from "./_Components/Hero";
 import HeroSkills from "./_Components/HeroSkills";
+import TestimonialItem, { TestimonialProps } from "./_Components/TestimonialItem";
+
+const randomTestimonial: TestimonialProps = {
+  from: {
+    name: "Mustafa Mohamed",
+    role: "Pharmacist"
+  },
+  feedback: "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Laborum consectetur quam similique nobis reiciendis, quod inventore, expedita blanditiis aut, modi sapiente molestias officia temporibus a debitis vitae quasi eum adipisci! Eius itaque, pariatur similique facere saepe laudantium doloribus suscipit id recusandae temporibus odio, reiciendis quos. Consectetur quo corporis praesentium debitis?"
+}
 
 export default function Home() {
+  const testimonials: TestimonialProps[] = [randomTestimonial, randomTestimonial, randomTestimonial]
   return (
     <>
       <section className="h-dvh relative flex items-center justify-center">
@@ -30,7 +40,22 @@ export default function Home() {
           <span>Response Time &#60; 100ms</span>
         </div>
       </section>
-      <section className="py-20">
+      <section className="py-20 px-5 bg-card/50">
+        <div className="mb-16 text-center space-y-6">
+          <h2 className="text-4xl text-foreground font-jakarta font-bold">Client <span className="text-primary">Testimonials</span></h2>
+          <span className="text-xl">What clients say about working with me</span>
+        </div>
+        <div className="grid grid-cols-12 gap-5">
+          {
+            testimonials.map((item, index) =>
+              <div key={item.from.name + index} className="col-span-12 md:col-span-4 p-5 rounded-md border border-border bg-console">
+                <TestimonialItem key={item.from.name} from={item.from} feedback={item.feedback} />
+              </div>
+            )
+          }
+        </div>
+      </section>
+      <section className="py-20 px-5">
         <div className="flex items-center justify-center max-sm:px-5">
           <div className="max-w-3xl max-sm:w-full text-center border border-border rounded-lg p-12 shadow-deep">
             <h2 className="text-3xl font-cairo font-bold mb-4 text-foreground font-jakarta">Let's Build Something <span className="text-primary">Smart</span></h2>

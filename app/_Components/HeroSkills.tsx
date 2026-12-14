@@ -14,11 +14,11 @@ export default function HeroSkills() {
             className="flex flex-col items-center justify-center gap-3 font-mono">
             <span className="">$ cat primary_skills.json</span>
             <div className="flex items-center justify-center flex-wrap gap-2">
-                <span className="bg-muted px-3 py-1 border border-transparent rounded-md duration-100 hover:border-primary cursor-default">Angular</span>
-                <span className="bg-muted px-3 py-1 border border-transparent rounded-md duration-100 hover:border-primary cursor-default">.Net</span>
-                <span className="bg-muted px-3 py-1 border border-transparent rounded-md duration-100 hover:border-primary cursor-default">SQL Server</span>
-                <span className="bg-muted px-3 py-1 border border-transparent rounded-md duration-100 hover:border-primary cursor-default">Docker</span>
-                <span className="bg-muted px-3 py-1 border border-transparent rounded-md duration-100 hover:border-primary cursor-default">C#</span>
+                <span className="bg-muted px-3 py-1 border border-transparent rounded-md duration-100 hover:border-primary hover:text-primary cursor-default">Angular</span>
+                <span className="bg-muted px-3 py-1 border border-transparent rounded-md duration-100 hover:border-primary hover:text-primary cursor-default">.Net</span>
+                <span className="bg-muted px-3 py-1 border border-transparent rounded-md duration-100 hover:border-primary hover:text-primary cursor-default">SQL Server</span>
+                <span className="bg-muted px-3 py-1 border border-transparent rounded-md duration-100 hover:border-primary hover:text-primary cursor-default">Docker</span>
+                <span className="bg-muted px-3 py-1 border border-transparent rounded-md duration-100 hover:border-primary hover:text-primary cursor-default">C#</span>
             </div>
         </motion.div>
     )
