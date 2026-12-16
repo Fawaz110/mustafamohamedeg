@@ -1,6 +1,7 @@
 "use client";
 import Link from 'next/link';
 import { motion } from 'motion/react';
+import H1 from './Headlines/H1';
 
 export default function Hero() {
     return (
@@ -13,9 +14,7 @@ export default function Hero() {
                 ease: [0.22, 1, 0.36, 1],
             }}
             className="">
-            <h1 className="text-5xl lg:text-7xl font-cairo font-bold text-primary mb-6">
-                Software <span className="text-foreground">engineer</span>
-            </h1>
+            <H1 title="Software engineer" main />
             <span className="text-2xl">Bridging research depth with real-world industry solutions.</span>
             <div className="flex items-center justify-center gap-5 mt-6 mb-14">
                 <div className="flex items-center justify-center gap-2">

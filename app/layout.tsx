@@ -46,9 +46,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
       dir="ltr"
     >
-      <body>
+      <body className="">
         <Navbar />
-        <div className="bg-console-2">
+        <div className="bg-console-2 max-md:py-20">
           {children}
         </div>
         <Footer />

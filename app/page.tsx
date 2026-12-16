@@ -2,8 +2,11 @@ import Link from "next/link";
 import TypingEffect from "./_Components/Animations/TypingEffect";
 import Hero from "./_Components/Hero";
 import HeroSkills from "./_Components/HeroSkills";
-import TestimonialItem, { TestimonialProps } from "./_Components/TestimonialItem";
-
+import TestimonialItem, { TestimonialProps } from "./_Components/Cards/TestimonialItem";
+import Image from "next/image";
+// const project = {
+//   cover: "../public/project.png"
+// }
 const randomTestimonial: TestimonialProps = {
   from: {
     name: "Mustafa Mohamed",
@@ -16,7 +19,7 @@ export default function Home() {
   const testimonials: TestimonialProps[] = [randomTestimonial, randomTestimonial, randomTestimonial]
   return (
     <>
-      <section className="h-dvh relative flex items-center justify-center">
+      <section className="h-dvh relative flex items-center justify-center pt-20">
         <div className="hero w-4xl max-sm:mx-5 mx-auto text-center">
           <div className="bg-console p-5 border border-border rounded-lg font-mono shadow-deep mb-8">
             <div className="flex items-center justify-between mb-4 text-sm text-muted-foreground">
@@ -42,10 +45,55 @@ export default function Home() {
       </section>
       <section className="py-20 px-5 bg-card/50">
         <div className="mb-16 text-center space-y-6">
+          <h2 className="text-4xl text-foreground font-jakarta font-bold">Featured <span className="text-primary">Projects</span></h2>
+          <span className="text-xl">Scalable backend solutions that power modern applications</span>
+        </div>
+        <div className="grid grid-cols-12 gap-5 mb-5">
+          <div className="col-span-12 md:col-span-4 overflow-hidden rounded-lg border border-border bg-console group/card hover:border-primary hover:shadow-primary duration-200">
+            <figure className="mb-5">
+              <Image
+                src="/project.png"
+                alt="project title"
+                width={200}
+                height={200}
+                className="w-full object-cover aspect-video group-hover/card:scale-110 duration-200"
+              />
+            </figure>
+            <div className="content px-3 pb-3">
+              <span className="inline-block text-primary font-mono text-sm mb-2">E-Commerce</span>
+              <h3 className="mb-3 font-semibold font-jakarta text-xl text-foreground line-clamp-1">Fare7a Store</h3>
+              <p className="line-clamp-2 mb-3">Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusamus, voluptatum.</p>
+              <div className="flex gap-2 items-center flex-wrap mb-3">
+                <span className="py-1 px-2 border border-border text-xs rounded-sm bg-card/40">Angular</span>
+                <span className="py-1 px-2 border border-border text-xs rounded-sm bg-card/40">.Net</span>
+                <span className="py-1 px-2 border border-border text-xs rounded-sm bg-card/40">SQL Server</span>
+              </div>
+              <Link href="/projects" className="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 border border-border border-input bg-background h-10 px-4 py-2 w-full group-hover/card:text-primary-foreground group-hover/card:bg-primary group-hover:text-primary-foreground transition-colors">
+                <span>View all projects</span>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-arrow-right preview-icon h-4 w-4">
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" />
+                </svg>
+              </Link>
+            </div>
+          </div>
+        </div>
+        <div className="flex justify-center">
+          <Link href="/projects" className="inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm font-medium font-mono cursor-pointer duration-200 ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 bg-primary text-primary-foreground hover:bg-primary/90 h-11 rounded-md px-8 btn-terminal group">
+            <span>View all projects</span>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-arrow-right preview-icon h-4 w-4">
+              <path d="M5 12h14" />
+              <path d="m12 5 7 7-7 7" />
+            </svg>
+          </Link>
+        </div>
+      </section>
+      <section className="py-20 px-5 bg-card/50">
+        <div className="mb-16 text-center space-y-6">
           <h2 className="text-4xl text-foreground font-jakarta font-bold">Client <span className="text-primary">Testimonials</span></h2>
           <span className="text-xl">What clients say about working with me</span>
         </div>
-        <div className="grid grid-cols-12 gap-5">
+        <div className="grid grid-cols-12 gap-5 mb-5">
           {
             testimonials.map((item, index) =>
               <div key={item.from.name + index} className="col-span-12 md:col-span-4 p-5 rounded-md border border-border bg-console">
@@ -53,6 +101,15 @@ export default function Home() {
               </div>
             )
           }
+        </div>
+        <div className="flex justify-center">
+          <Link href="/testimonials" className="inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm font-medium font-mono cursor-pointer duration-200 ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 bg-primary text-primary-foreground hover:bg-primary/90 h-11 rounded-md px-8 btn-terminal group">
+            <span>View all testimonials</span>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-arrow-right preview-icon h-4 w-4">
+              <path d="M5 12h14" />
+              <path d="m12 5 7 7-7 7" />
+            </svg>
+          </Link>
         </div>
       </section>
       <section className="py-20 px-5">
