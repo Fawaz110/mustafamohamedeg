@@ -1,7 +1,7 @@
 import H1 from "@/app/_Components/Headlines/H1";
 import H2 from "@/app/_Components/Headlines/H2";
 
-export default function Contact() {
+export default function ContactPage() {
   return (
     <>
       <div className="min-h-dvh relative text-center pt-20 px-5 max-w-4xl mx-auto">

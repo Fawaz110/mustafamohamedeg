@@ -1,15 +1,16 @@
 
 export interface ProjectSummary {
+    logo: string,
     cover: string,
     title: string,
-    normalizedTitle: string,
+    slug: string,
     description: string,
     category: string,
     techStack: string[],
 }
 
-export interface projectDetail extends ProjectSummary {
-    goal:string,
+export interface projectDetails extends ProjectSummary {
+    goal: string,
     challenges: string,
     solution: string,
     demo: string,
@@ -17,13 +18,13 @@ export interface projectDetail extends ProjectSummary {
         scale: string,
         timeLine: string,
         performance: string
-    }
+    },
+    feedback: {
+        content: string,
+        from: string
+    },
+    gallery: string[]
 }
 
-export const projectsSummary: ProjectSummary[] = [
 
-]
 
-export const projectsDetails: projectDetail[] = [
-
-]
