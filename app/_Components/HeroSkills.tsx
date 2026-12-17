@@ -11,7 +11,7 @@ export default function HeroSkills() {
                 delay: 1.8,
                 ease: [0.22, 1, 0.36, 1],
             }}
-            className="flex flex-col items-center justify-center gap-3 font-mono">
+            className="flex flex-col items-center justify-center gap-3 font-mono mb-5">
             <span className="">$ cat primary_skills.json</span>
             <div className="flex items-center justify-center flex-wrap gap-2">
                 <span className="bg-muted px-3 py-1 border border-transparent rounded-md duration-100 hover:border-primary hover:text-primary cursor-default">Angular</span>

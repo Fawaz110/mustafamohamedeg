@@ -48,7 +48,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <body className="">
         <Navbar />
-        <div className="bg-console-2 max-md:py-20">
+        <div className="bg-console-2 py-20">
           {children}
         </div>
         <Footer />

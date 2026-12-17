@@ -4,6 +4,7 @@ import Hero from "./_Components/Hero";
 import HeroSkills from "./_Components/HeroSkills";
 import TestimonialItem, { TestimonialProps } from "./_Components/Cards/TestimonialItem";
 import Image from "next/image";
+import H2 from "./_Components/Headlines/H2";
 // const project = {
 //   cover: "../public/project.png"
 // }
@@ -19,7 +20,7 @@ export default function Home() {
   const testimonials: TestimonialProps[] = [randomTestimonial, randomTestimonial, randomTestimonial]
   return (
     <>
-      <section className="h-dvh relative flex items-center justify-center pt-20">
+      <section className="min-h-dvh relative flex flex-wrap items-center justify-center">
         <div className="hero w-4xl max-sm:mx-5 mx-auto text-center">
           <div className="bg-console p-5 border border-border rounded-lg font-mono shadow-deep mb-8">
             <div className="flex items-center justify-between mb-4 text-sm text-muted-foreground">
@@ -38,9 +39,35 @@ export default function Home() {
           <Hero />
           <HeroSkills />
         </div>
-        <div className="absolute bottom-2 left-2 right-2 font-mono flex items-center justify-between text-sm">
+        <div className="w-full px-2 font-mono flex items-center justify-between text-sm max-sm:text-xs">
           <span>System Status: online</span>
           <span>Response Time &#60; 100ms</span>
+        </div>
+      </section>
+      <section>
+        <div className="max-w-4xl mx-auto grid md:grid-cols-2 gap-12 items-center py-20">
+          <div className="order-2 md:order-1">
+            <figure className="rounded-lg overflow-hidden border border-border group/image shadow-md shadow-transparent duration-200 hover:shadow-primary">
+              <img className="w-full group-hover/image:scale-105 duration-200 aspect-3/4" loading="lazy" src="/me-1.webp" alt="Mustafa Mohamed Portrait" />
+            </figure>
+          </div>
+          <div className="order-1 md:order-2 space-y-5">
+            <H2 title="Build digital infrastructure" />
+            <p className="text-lg text-balance">Rising Software engineer with {(new Date()).getFullYear() - 2024}+ years of experience architecting and leading the development of scalable backend systems. I focus on system design, performance optimization, and clean architecture, with deep expertise in .Net, API design, and data intensive applications. I build production-ready platforms from high-growth startups to complex SaaS systems designed to scale, evolve, and support real business impact.</p>
+            <div className="flex flex-wrap gap-2">
+              <span className="bg-primary/10 text-primary px-3 py-1 border border-border rounded-md cursor-default">Saas</span>
+              <span className="bg-primary/10 text-primary px-3 py-1 border border-border rounded-md cursor-default">EdTech</span>
+              <span className="bg-primary/10 text-primary px-3 py-1 border border-border rounded-md cursor-default">FinTech</span>
+              {/* <span className="bg-primary/10 text-primary px-3 py-1 border border-border rounded-md cursor-default">AI Integration</span> */}
+            </div>
+            <Link href="/about" className="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-mono font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 bg-primary text-primary-foreground hover:bg-primary/90 h-10 px-4 py-2 btn-terminal group">
+              <span>Learn more about me</span>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-arrow-right ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform">
+              <path d="M5 12h14"/>
+              <path d="m12 5 7 7-7 7"/>
+              </svg>
+            </Link>
+          </div>
         </div>
       </section>
       <section className="py-20 px-5 bg-card/50">
