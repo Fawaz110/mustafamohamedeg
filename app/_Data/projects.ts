@@ -26,5 +26,6 @@ export interface projectDetails extends ProjectSummary {
     gallery: string[]
 }
 
+export const projects: projectDetails[] = [];
 
-
+export const getProjectDetails = (slug: string) => projects.find(project => project.slug == slug);

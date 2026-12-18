@@ -23,8 +23,8 @@
   --color-primary: #fbbd23;
   --color-primary-foreground: #121417;
   --color-console: #1A1D22;
-  --color-console-2: #1b1d23;
-  --color-card: #16181C;
+  --color-console-2: #16181C;
+  --color-card: #1b1d23;
   --color-muted: #21252b;
   --color-foreground: #fff2cc;
   --color-primary-hover: #83E2B6;
@@ -32,6 +32,7 @@
   --color-accent-blue: #004080;
   --color-p: #b8af94;
   --shadow-deep: 0 8px 32px #090a0ce6;
+  --shadow-md: 0 4px 20px #090a0ce6;
   --font-jakarta: Plus_Jakarta_Sans, sans-serif;
   --font-inter: Inter, sans-serif;
   --font-jetbrains-mono: JetBrains_Mono, sans-serif;
